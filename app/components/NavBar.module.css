@@ -1,0 +1,26 @@
+.navBar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: black;
+    color: white;
+}
+
+.logo{
+    font-size: large;
+    font-weight: bold;
+}
+
+.navLinks{
+    display: flex;
+    gap: 1rem;
+}
+
+.navLink{
+    color: white;
+    text-decoration: none;
+}
+
+.navLink:hover{
+    text-decoration: underline;
+}
